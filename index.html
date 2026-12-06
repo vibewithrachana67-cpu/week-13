@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rachana's elegant personal portfolio">
+    <title>Rachana | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p class="brand-label">THE PERSONAL JOURNAL OF</p>
+        <h1>RACHANA</h1>
+        <p class="tagline">Elegance in Every Little Detail</p>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#interests">INTERESTS</a>
+            <a href="#gallery">GALLERY</a>
+            <a href="#guestbook">GUESTBOOK</a>
+        </nav>
+
+        <button id="theme-button" type="button">Dark Mode</button>
+    </header>
+
+    <main>
+        <section id="home" class="section hero">
+            <p class="eyebrow">A LITTLE WORLD OF MY OWN</p>
+            <h2>Welcome to My World.</h2>
+            <p id="greeting">Welcome to my portfolio!</p>
+            <p>
+                A collection of my interests, inspirations, dreams,
+                and the little things that make life beautiful.
+            </p>
+            <a href="#about" class="text-link">DISCOVER MORE ↓</a>
+        </section>
+
+        <section id="about" class="section">
+            <p class="eyebrow">01 — INTRODUCTION</p>
+            <h2>About Me</h2>
+
+            <div class="card about-card">
+                <img
+                    class="profile-image"
+                    src="R.JPG"
+                    alt="Elegant fashion inspiration"
+                >
+
+                <h3>Meet Rachana</h3>
+                <p><strong>Name:</strong> Rachana</p>
+                <p><strong>Hometown:</strong> Nepal</p>
+                <p><strong>University:</strong> Seoul Theological University</p>
+
+                <p>
+                    I am someone who enjoys creativity, fashion, learning,
+                    and discovering new experiences. I believe true elegance
+                    comes from confidence, kindness, and being yourself.
+                </p>
+            </div>
+        </section>
+
+        <section id="interests" class="section">
+            <p class="eyebrow">02 — MY PERSONAL INSPIRATIONS</p>
+            <h2>Things I Love</h2>
+
+            <div class="card">
+                <p>A few of my favorite interests and hobbies:</p>
+                <div id="hobby-list"></div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <p class="eyebrow">03 — VISUAL DIARY</p>
+            <h2>The Inspiration Gallery</h2>
+
+            <div class="card gallery-card">
+                <img
+                    id="gallery-img"
+                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900"
+                    alt="Fashion inspiration gallery"
+                >
+
+                <h3 id="gallery-description">Timeless Fashion</h3>
+                <p id="gallery-counter">Photo 1 of 4</p>
+
+                <button id="next-photo" type="button">
+                    NEXT IMAGE →
+                </button>
+            </div>
+        </section>
+
+        <section id="guestbook" class="section">
+            <p class="eyebrow">04 — YOUR THOUGHTS</p>
+            <h2>Leave a Note</h2>
+
+            <div class="card">
+                <p>Every kind word makes this little space more special.</p>
+
+                <form id="guestbook-form">
+                    <label for="visitor-name">Your Name</label>
+                    <input
+                        type="text"
+                        id="visitor-name"
+                        placeholder="Your name"
+                        required
+                    >
+
+                    <label for="visitor-message">Your Message</label>
+                    <textarea
+                        id="visitor-message"
+                        placeholder="Write your message..."
+                        required
+                    ></textarea>
+
+                    <button type="submit">SUBMIT MESSAGE</button>
+                </form>
+
+                <div id="guestbook-messages"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="footer-brand">RACHANA</p>
+        <p>Style is personal. Elegance is timeless.</p>
+        <p>&copy; 2026 Rachana. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

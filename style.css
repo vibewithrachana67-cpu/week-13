@@ -1,0 +1,384 @@
+
+/* GLOBAL RESET */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* GENERAL STYLE */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Times New Roman", Georgia, serif;
+    background-color: #f8f6f0;
+    color: #17233b;
+    line-height: 1.8;
+}
+
+header {
+    background-color: #101c32;
+    color: #f8f6f0;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 4px solid #b69a62;
+}
+
+.brand-label {
+    font-family: Arial, sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    letter-spacing: 12px;
+    margin: 8px 0;
+}
+
+.tagline {
+    color: #d6c49e;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+nav a {
+    color: #f8f6f0;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    color: #d6c49e;
+}
+
+button {
+    background-color: #b69a62;
+    color: #101c32;
+    border: 1px solid #b69a62;
+    padding: 12px 24px;
+    min-height: 44px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin: 8px 5px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #101c32;
+    color: #f8f6f0;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+.section {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.eyebrow {
+    color: #9b804c;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+}
+
+.section h2 {
+    font-size: 2.3rem;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #17233b;
+}
+
+/* HERO */
+.hero {
+    padding: 50px 25px;
+    background-color: #eeeadf;
+    border-top: 1px solid #b69a62;
+    border-bottom: 1px solid #b69a62;
+    margin-top: 15px;
+}
+
+.hero h2 {
+    font-size: 2.7rem;
+}
+
+.text-link {
+    display: inline-block;
+    color: #8a7042;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* CARDS */
+.card {
+    width: 100%;
+    max-width: 720px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #d5c49f;
+    box-shadow: 0 5px 18px rgba(16, 28, 50, 0.07);
+}
+
+.card h3 {
+    color: #8a7042;
+    font-weight: normal;
+    font-size: 1.5rem;
+}
+
+.about-card {
+    text-align: center;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 280px;
+    object-fit: cover;
+    margin: 0 auto 25px;
+}
+
+/* HOBBY LIST */
+#hobby-list ul {
+    display: inline-block;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#hobby-list li {
+    padding: 5px 0;
+}
+
+/* GALLERY */
+.gallery-card {
+    text-align: center;
+}
+
+#gallery-img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+}
+
+#gallery-description {
+    color: #8a7042;
+    font-size: 1.4rem;
+}
+
+#gallery-counter {
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+label {
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5c49f;
+    background-color: #fcfbf8;
+    color: #17233b;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#guestbook-messages {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.guestbook-entry {
+    border-top: 1px solid #d5c49f;
+    padding: 12px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #101c32;
+    color: #f8f6f0;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 4px solid #b69a62;
+}
+
+.footer-brand {
+    font-size: 1.7rem;
+    letter-spacing: 7px;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background-color: #111722;
+    color: #f1eee7;
+}
+
+body.dark-mode header,
+body.dark-mode footer {
+    background-color: #080d17;
+}
+
+body.dark-mode .hero {
+    background-color: #202a3a;
+    border-color: #b69a62;
+}
+
+body.dark-mode .section h2 {
+    color: #e3d3ae;
+}
+
+body.dark-mode .card {
+    background-color: #202a3a;
+    color: #f1eee7;
+    border-color: #806c48;
+}
+
+body.dark-mode .card h3,
+body.dark-mode #gallery-description {
+    color: #d6c49e;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #303a49;
+    color: white;
+    border-color: #806c48;
+}
+
+body.dark-mode #gallery-counter {
+    color: #ccc;
+}
+
+/* TABLET */
+@media (min-width: 769px) and (max-width: 1024px) {
+    main {
+        max-width: 900px;
+    }
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+        letter-spacing: 6px;
+    }
+
+    .hero h2 {
+        font-size: 1.7rem;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 7px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .section {
+        margin-bottom: 35px;
+    }
+
+    .section h2 {
+        font-size: 1.7rem;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 100%;
+        padding: 16px;
+        margin: 15px 0;
+    }
+
+    .profile-image {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #gallery-img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    button {
+        min-height: 44px;
+        max-width: 100%;
+    }
+
+    input,
+    textarea {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 18px 10px;
+    }
+}
